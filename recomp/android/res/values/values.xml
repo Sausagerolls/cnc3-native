@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">GAMENAME</string>
+  <string name="program">PROGRAM</string>
+  <string name="patch">PATCH</string>
+  <color name="icon">ICONCOLOUR</color>
+  <style name="Full" parent="@android:style/Theme.Material.NoActionBar">
+    <item name="android:windowFullscreen">true</item>
+    <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+    <item name="android:windowBackground">@android:color/black</item>
+  </style>
+</resources>
