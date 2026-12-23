@@ -76,6 +76,10 @@ The camera, panel and text-box code uses addresses inside each game program, lis
 
 Set `ANDROID_HOME`, `ANDROID_NDK_HOME` and `JAVA_HOME`. The app needs Android 10 and a 64-bit ARM device. Text is drawn by Android's own text engine (`recomp/android/Fonts.java`), with the game's RussellSquare font.
 
+**Save an .ipa.** **More > Build and Save IPA…** builds the app and saves it as an `.ipa` file in a folder you choose, with no device connected. It is signed
+for the devices registered with your Apple team and does not hold your game files, so copy those to the device as well.
+Keep it to yourself: it holds code made from your copy of the game.
+
 **Keep it from expiring.** An app you build yourself stops opening when its signing profile or certificate runs out, after a year with a
 paid Apple developer account. Install [Renewal](https://github.com/Sausagerolls/renewal), a free tool for the Mac, and leave
 **Keep it from expiring with Renewal** on. It gets a copy of the app and installs it again in time.
